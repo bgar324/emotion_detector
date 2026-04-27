@@ -23,7 +23,7 @@ pip install -r REQUIREMENTS.txt
 
 ```bash
 cd src
-python video_emotion_color_demo.py
+python main.py
 ```
 
 If OpenCV reports that camera access was denied, allow your terminal app to use
